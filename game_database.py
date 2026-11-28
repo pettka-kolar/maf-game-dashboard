@@ -1192,5 +1192,32 @@ GAME_DATABASE = {
         "backup_peak": 0,
         "release_date": "2026-12-11",
         "origin": None
+    },
+    "Near the Fear": {
+        "steam_id": 1927200,
+        "metacritic_slug": "pc/near-the-fear",
+        "opencritic_id": 0,
+        "opencritic_slug": "near-the-fear",
+        "backup_peak": 0,
+        "release_date": "2026-12-01",
+        "origin": "CZ"
+    },
+    "Hope Timbre": {
+        "steam_id": 2873610,
+        "metacritic_slug": "pc/hope-timbre",
+        "opencritic_id": 0,
+        "opencritic_slug": "hope-timbre",
+        "backup_peak": 0,
+        "release_date": "2026-12-03",
+        "origin": "CZ"
+    },
+    "Mourning Tide": {
+        "steam_id": 2799050,
+        "metacritic_slug": "pc/mourning-tide",
+        "opencritic_id": 0,
+        "opencritic_slug": "mourning-tide",
+        "backup_peak": 0,
+        "release_date": "2026-12-11",
+        "origin": "CZ"
     }
 }
