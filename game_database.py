@@ -1080,5 +1080,117 @@ GAME_DATABASE = {
         "backup_peak": 0,
         "release_date": "2026-11-30",
         "origin": None
+    },
+
+    # -------------------------------------------------------------------------
+    # DECEMBER 2026 RELEASES & ACTIVE TRACKS
+    # -------------------------------------------------------------------------
+    "Hela: of Mice & Magic": {
+        "steam_id": 3161310,
+        "metacritic_slug": "pc/hela-of-mice-and-magic",
+        "opencritic_id": 0,
+        "opencritic_slug": "hela-of-mice-and-magic",
+        "backup_peak": 0,
+        "release_date": "2026-12-01",
+        "origin": None
+    },
+    "The Outer Worlds 2: Side Effects Guaranteed": {
+        "steam_id": 4465910,
+        "metacritic_slug": "pc/the-outer-worlds-2-side-effects-guaranteed",
+        "opencritic_id": 0,
+        "opencritic_slug": "the-outer-worlds-2-side-effects-guaranteed",
+        "backup_peak": 0,
+        "release_date": "2026-12-02",
+        "origin": None
+    },
+    "Thief: The Dark Project Remastered": {
+        "steam_id": 4200960,
+        "metacritic_slug": "pc/thief-the-dark-project-remastered",
+        "opencritic_id": 0,
+        "opencritic_slug": "thief-the-dark-project-remastered",
+        "backup_peak": 0,
+        "release_date": "2026-12-03",
+        "origin": None
+    },
+    "Dragon Quest Monsters: The Withered World": {
+        "steam_id": 3681610,
+        "metacritic_slug": "pc/dragon-quest-monsters-the-withered-world",
+        "opencritic_id": 0,
+        "opencritic_slug": "dragon-quest-monsters-the-withered-world",
+        "backup_peak": 0,
+        "release_date": "2026-12-03",
+        "origin": None
+    },
+    "Warhammer 40,000: Dawn of War IV": {
+        "steam_id": 2272360,
+        "metacritic_slug": "pc/warhammer-40000-dawn-of-war-iv",
+        "opencritic_id": 0,
+        "opencritic_slug": "warhammer-40-000-dawn-of-war-iv",
+        "backup_peak": 0,
+        "release_date": "2026-12-03",
+        "origin": None
+    },
+    "Rayman Legends Retold": {
+        "steam_id": 4084710,
+        "metacritic_slug": "playstation-5/rayman-legends-retold",
+        "opencritic_id": 0,
+        "opencritic_slug": "rayman-legends-retold",
+        "backup_peak": 0,
+        "release_date": "2026-12-03",
+        "origin": None
+    },
+    "Guns of Eschaton": {
+        "steam_id": 3734220,
+        "metacritic_slug": "pc/guns-of-eschaton",
+        "opencritic_id": 0,
+        "opencritic_slug": "guns-of-eschaton",
+        "backup_peak": 0,
+        "release_date": "2026-12-08",
+        "origin": None
+    },
+    "Professor Layton and the New World of Steam": {
+        "steam_id": 3384600,
+        "metacritic_slug": "pc/professor-layton-and-the-new-world-of-steam",
+        "opencritic_id": 0,
+        "opencritic_slug": "professor-layton-and-the-new-world-of-steam",
+        "backup_peak": 0,
+        "release_date": "2026-12-10",
+        "origin": None
+    },
+    "Attack on Titan 3": {
+        "steam_id": 2916700,
+        "metacritic_slug": "pc/attack-on-titan-3",
+        "opencritic_id": 0,
+        "opencritic_slug": "attack-on-titan-3",
+        "backup_peak": 0,
+        "release_date": "2026-12-10",
+        "origin": None
+    },
+    "Stage Tour": {
+        "steam_id": 4452700,
+        "metacritic_slug": "playstation-5/stage-tour",
+        "opencritic_id": 0,
+        "opencritic_slug": "stage-tour",
+        "backup_peak": 0,
+        "release_date": "2026-12-10",
+        "origin": None
+    },
+    "Citystate Metropolis": {
+        "steam_id": 2828020,
+        "metacritic_slug": "pc/citystate-metropolis",
+        "opencritic_id": 0,
+        "opencritic_slug": "citystate-metropolis",
+        "backup_peak": 0,
+        "release_date": "2026-12-10",
+        "origin": None
+    },
+    "Path of Exile 2 (1.0)": {
+        "steam_id": 2694490,
+        "metacritic_slug": "pc/path-of-exile-2",
+        "opencritic_id": 0,
+        "opencritic_slug": "path-of-exile-2",
+        "backup_peak": 0,
+        "release_date": "2026-12-11",
+        "origin": None
     }
 }
