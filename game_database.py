@@ -1219,5 +1219,77 @@ GAME_DATABASE = {
         "backup_peak": 0,
         "release_date": "2026-12-11",
         "origin": "CZ"
+    },
+    "Frostpunk 2: The Surge": {
+        "steam_id": 4124760,
+        "metacritic_slug": "pc/frostpunk-2-the-surge",
+        "opencritic_id": 0,
+        "opencritic_slug": "frostpunk-2-the-surge",
+        "backup_peak": 0,
+        "release_date": "2026-12-14",
+        "origin": None
+    },
+    "Yooka-Laylee and the Impossible Lair: Definitive Edition": {
+        "steam_id": 846870,
+        "metacritic_slug": "pc/yooka-laylee-and-the-impossible-lair-definitive-edition",
+        "opencritic_id": 0,
+        "opencritic_slug": "yooka-laylee-and-the-impossible-lair-definitive-edition",
+        "backup_peak": 0,
+        "release_date": "2026-12-15",
+        "origin": None
+    },
+    "Defilade (Early Access)": {
+        "steam_id": 5246700,
+        "metacritic_slug": "pc/defilade",
+        "opencritic_id": 0,
+        "opencritic_slug": "defilade",
+        "backup_peak": 0,
+        "release_date": "2026-12-15",
+        "origin": None
+    },
+    "Sanitarium Enhanced": {
+        "steam_id": 4980620,
+        "metacritic_slug": "pc/sanitarium-enhanced",
+        "opencritic_id": 0,
+        "opencritic_slug": "sanitarium-enhanced",
+        "backup_peak": 0,
+        "release_date": "2026-12-15",
+        "origin": None
+    },
+    "Lumi: A Cat in the Mist": {
+        "steam_id": 5288740,
+        "metacritic_slug": "pc/lumi-a-cat-in-the-mist",
+        "opencritic_id": 0,
+        "opencritic_slug": "lumi-a-cat-in-the-mist",
+        "backup_peak": 0,
+        "release_date": "2026-12-25",
+        "origin": None
+    },
+    "Rest Stop": {
+        "steam_id": 4547180,
+        "metacritic_slug": "pc/rest-stop",
+        "opencritic_id": 0,
+        "opencritic_slug": "rest-stop",
+        "backup_peak": 0,
+        "release_date": "2026-12-28",
+        "origin": None
+    },
+    "Nightfall Surge": {
+        "steam_id": 4134240,
+        "metacritic_slug": "pc/nightfall-surge",
+        "opencritic_id": 0,
+        "opencritic_slug": "nightfall-surge",
+        "backup_peak": 0,
+        "release_date": "2026-12-16",
+        "origin": "CZ"
+    },
+    "Hero of the Kingdom: Echoes": {
+        "steam_id": 5131800,
+        "metacritic_slug": "pc/hero-of-the-kingdom-echoes",
+        "opencritic_id": 0,
+        "opencritic_slug": "hero-of-the-kingdom-echoes",
+        "backup_peak": 0,
+        "release_date": "2026-12-22",
+        "origin": "SK"
     }
 }
