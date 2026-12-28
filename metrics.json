@@ -2,7 +2,7 @@
     "Beast of Reincarnation (Game Pass)": {
         "all_time_peak": 14860,
         "release_date": "Aug 3, 2026",
-        "live_ccu": 44,
+        "live_ccu": 47,
         "steam_rating": 64.7,
         "total_reviews": 1623,
         "opencritic_score": 72,
@@ -16,7 +16,7 @@
     "Big Walk": {
         "all_time_peak": 46345,
         "release_date": "2099-01-01",
-        "live_ccu": 2054,
+        "live_ccu": 2043,
         "steam_rating": 93.76,
         "total_reviews": 41567,
         "opencritic_score": 89,
@@ -30,7 +30,7 @@
     "Akatori": {
         "all_time_peak": 177,
         "release_date": "2099-01-01",
-        "live_ccu": 2,
+        "live_ccu": 0,
         "steam_rating": 74.05,
         "total_reviews": 158,
         "opencritic_score": "N/A",
@@ -58,7 +58,7 @@
     "Iron Nest: Heavy Turest Simulator": {
         "all_time_peak": 17495,
         "release_date": "2099-01-01",
-        "live_ccu": 426,
+        "live_ccu": 417,
         "steam_rating": 97.82,
         "total_reviews": 9665,
         "opencritic_score": "N/A",
@@ -86,7 +86,7 @@
     "Pax Autocratica (Early Access)": {
         "all_time_peak": 6123,
         "release_date": "2099-01-01",
-        "live_ccu": 106,
+        "live_ccu": 110,
         "steam_rating": 91.3,
         "total_reviews": 2323,
         "opencritic_score": "N/A",
@@ -100,7 +100,7 @@
     "Agent 64: Spies Never Die": {
         "all_time_peak": 772,
         "release_date": "2099-01-01",
-        "live_ccu": 2,
+        "live_ccu": 4,
         "steam_rating": 87.14,
         "total_reviews": 879,
         "opencritic_score": 73,
@@ -114,7 +114,7 @@
     "Riftstorm (Early Access)": {
         "all_time_peak": 713,
         "release_date": "2099-01-01",
-        "live_ccu": 8,
+        "live_ccu": 5,
         "steam_rating": 83.24,
         "total_reviews": 364,
         "opencritic_score": "N/A",
@@ -142,7 +142,7 @@
     "Security 51": {
         "all_time_peak": 1251,
         "release_date": "Aug 12, 2026",
-        "live_ccu": 14,
+        "live_ccu": 17,
         "steam_rating": 73.83,
         "total_reviews": 256,
         "opencritic_score": "N/A",
@@ -156,7 +156,7 @@
     "Agefield High: Rock the School": {
         "all_time_peak": 2413,
         "release_date": "2099-01-01",
-        "live_ccu": 2,
+        "live_ccu": 4,
         "steam_rating": 38.88,
         "total_reviews": 481,
         "opencritic_score": 34,
@@ -170,7 +170,7 @@
     "Duskfade": {
         "all_time_peak": 964,
         "release_date": "2099-01-01",
-        "live_ccu": 14,
+        "live_ccu": 17,
         "steam_rating": 90.4,
         "total_reviews": 646,
         "opencritic_score": 79,
@@ -184,9 +184,9 @@
     "Madden NFL 27": {
         "all_time_peak": 6412,
         "release_date": "2099-01-01",
-        "live_ccu": 2927,
-        "steam_rating": 41.56,
-        "total_reviews": 2026,
+        "live_ccu": 2241,
+        "steam_rating": 41.62,
+        "total_reviews": 2028,
         "opencritic_score": 75,
         "metacritic_score": "N/A",
         "price_current_eur": 27.99,
@@ -198,7 +198,7 @@
     "Sandustry (Game Pass)": {
         "all_time_peak": 12550,
         "release_date": "2099-01-01",
-        "live_ccu": 472,
+        "live_ccu": 458,
         "steam_rating": 97.43,
         "total_reviews": 3924,
         "opencritic_score": "N/A",
@@ -226,7 +226,7 @@
     "Hell let loose - Vietnam": {
         "all_time_peak": 30448,
         "release_date": "2099-01-01",
-        "live_ccu": 494,
+        "live_ccu": 394,
         "steam_rating": 62.87,
         "total_reviews": 9491,
         "opencritic_score": 73,
@@ -268,9 +268,9 @@
     "Twisted Tower": {
         "all_time_peak": 826,
         "release_date": "2099-01-01",
-        "live_ccu": 16,
-        "steam_rating": 90.7,
-        "total_reviews": 1958,
+        "live_ccu": 9,
+        "steam_rating": 90.71,
+        "total_reviews": 1959,
         "opencritic_score": 83,
         "metacritic_score": 75,
         "price_current_eur": 9.89,
@@ -282,7 +282,7 @@
     "Feed the Scorchpot": {
         "all_time_peak": 998,
         "release_date": "2099-01-01",
-        "live_ccu": 37,
+        "live_ccu": 35,
         "steam_rating": 94.76,
         "total_reviews": 229,
         "opencritic_score": "N/A",
@@ -296,7 +296,7 @@
     "Mortal Shell II": {
         "all_time_peak": 44435,
         "release_date": "2099-01-01",
-        "live_ccu": 749,
+        "live_ccu": 764,
         "steam_rating": 83.58,
         "total_reviews": 10850,
         "opencritic_score": 83,
@@ -310,7 +310,7 @@
     "Polylithic": {
         "all_time_peak": 186,
         "release_date": "Nov 9, 2023",
-        "live_ccu": 3,
+        "live_ccu": 6,
         "steam_rating": 74.4,
         "total_reviews": 207,
         "opencritic_score": "N/A",
@@ -338,7 +338,7 @@
     "1666: Amsterdam": {
         "all_time_peak": 2069,
         "release_date": "2099-01-01",
-        "live_ccu": 15,
+        "live_ccu": 14,
         "steam_rating": 60.08,
         "total_reviews": 496,
         "opencritic_score": "N/A",
@@ -352,7 +352,7 @@
     "Once Human": {
         "all_time_peak": 44220,
         "release_date": "Jul 9, 2024",
-        "live_ccu": 8401,
+        "live_ccu": 8578,
         "steam_rating": 97.14,
         "total_reviews": 35,
         "opencritic_score": 74,
@@ -366,9 +366,9 @@
     "Aliens: Fireteam Elite 2": {
         "all_time_peak": 7724,
         "release_date": "2099-01-01",
-        "live_ccu": 73,
-        "steam_rating": 61.11,
-        "total_reviews": 2949,
+        "live_ccu": 77,
+        "steam_rating": 61.13,
+        "total_reviews": 2948,
         "opencritic_score": 63,
         "metacritic_score": 64,
         "price_current_eur": 39.99,
@@ -380,7 +380,7 @@
     "Brigandine Abyss": {
         "all_time_peak": 661,
         "release_date": "2099-01-01",
-        "live_ccu": 4,
+        "live_ccu": 2,
         "steam_rating": 46.85,
         "total_reviews": 143,
         "opencritic_score": 70,
@@ -408,7 +408,7 @@
     "Resonance: A Plague Tale Legacy": {
         "all_time_peak": 5450,
         "release_date": "2099-01-01",
-        "live_ccu": 99,
+        "live_ccu": 135,
         "steam_rating": 92.58,
         "total_reviews": 1967,
         "opencritic_score": 81,
@@ -422,7 +422,7 @@
     "Star Wars Zero Company": {
         "all_time_peak": 77586,
         "release_date": "2099-01-01",
-        "live_ccu": 1724,
+        "live_ccu": 1679,
         "steam_rating": 83.79,
         "total_reviews": 20251,
         "opencritic_score": 84,
@@ -450,7 +450,7 @@
     "Serious Sam: Shatterverse": {
         "all_time_peak": 1451,
         "release_date": "Aug 31, 2026",
-        "live_ccu": 7,
+        "live_ccu": 8,
         "steam_rating": 46.98,
         "total_reviews": 364,
         "opencritic_score": "N/A",
@@ -478,7 +478,7 @@
     "Crimson Moon": {
         "all_time_peak": 10050,
         "release_date": "2099-01-01",
-        "live_ccu": 14,
+        "live_ccu": 17,
         "steam_rating": 59.83,
         "total_reviews": 2136,
         "opencritic_score": "N/A",
@@ -492,7 +492,7 @@
     "WheelMates": {
         "all_time_peak": 1182,
         "release_date": "2099-01-01",
-        "live_ccu": 23,
+        "live_ccu": 21,
         "steam_rating": 84.43,
         "total_reviews": 501,
         "opencritic_score": "N/A",
@@ -506,7 +506,7 @@
     "Withering Realms": {
         "all_time_peak": 370,
         "release_date": "2099-01-01",
-        "live_ccu": 13,
+        "live_ccu": 11,
         "steam_rating": 95.35,
         "total_reviews": 387,
         "opencritic_score": "N/A",
@@ -520,9 +520,9 @@
     "The Blood of Dawnwalker": {
         "all_time_peak": 77773,
         "release_date": "2 Sep, 2026",
-        "live_ccu": 2453,
+        "live_ccu": 2458,
         "steam_rating": 88.33,
-        "total_reviews": 15988,
+        "total_reviews": 15989,
         "opencritic_score": "N/A",
         "metacritic_score": 83,
         "price_current_eur": 55.99,
@@ -562,7 +562,7 @@
     "SpeedRunners 2: King of Speed (Game Pass)": {
         "all_time_peak": 4853,
         "release_date": "2099-01-01",
-        "live_ccu": 2581,
+        "live_ccu": 3168,
         "steam_rating": 56.53,
         "total_reviews": 375,
         "opencritic_score": "N/A",
@@ -576,7 +576,7 @@
     "Onimusha: Way of the Sword": {
         "all_time_peak": 84794,
         "release_date": "2099-01-01",
-        "live_ccu": 1380,
+        "live_ccu": 1369,
         "steam_rating": 93.78,
         "total_reviews": 6804,
         "opencritic_score": "N/A",
@@ -590,7 +590,7 @@
     "NBA 2K27": {
         "all_time_peak": 31150,
         "release_date": "2099-01-01",
-        "live_ccu": 12552,
+        "live_ccu": 12998,
         "steam_rating": 55.21,
         "total_reviews": 2342,
         "opencritic_score": "N/A",
@@ -618,7 +618,7 @@
     "Wanderburg (Early Access)": {
         "all_time_peak": 10426,
         "release_date": "2099-01-01",
-        "live_ccu": 103,
+        "live_ccu": 119,
         "steam_rating": 79.68,
         "total_reviews": 1491,
         "opencritic_score": "N/A",
@@ -632,7 +632,7 @@
     "Moonlighter 2": {
         "all_time_peak": 3861,
         "release_date": "19 Nov, 2025",
-        "live_ccu": 157,
+        "live_ccu": 166,
         "steam_rating": 82.31,
         "total_reviews": 1899,
         "opencritic_score": "N/A",
@@ -646,7 +646,7 @@
     "Valheim 1.0": {
         "all_time_peak": 308032,
         "release_date": "2 Feb, 2021",
-        "live_ccu": 13551,
+        "live_ccu": 13403,
         "steam_rating": 94.22,
         "total_reviews": 277519,
         "opencritic_score": 81,
@@ -660,9 +660,9 @@
     "Wardogs (Early Access)": {
         "all_time_peak": 425674,
         "release_date": "2099-01-01",
-        "live_ccu": 16404,
+        "live_ccu": 15687,
         "steam_rating": 76.56,
-        "total_reviews": 129766,
+        "total_reviews": 129776,
         "opencritic_score": "N/A",
         "metacritic_score": "N/A",
         "price_current_eur": 31.99,
@@ -688,7 +688,7 @@
     "Aniimo": {
         "all_time_peak": 167956,
         "release_date": "2099-01-01",
-        "live_ccu": 8857,
+        "live_ccu": 9980,
         "steam_rating": 72.91,
         "total_reviews": 26979,
         "opencritic_score": "N/A",
@@ -702,7 +702,7 @@
     "Active Matter": {
         "all_time_peak": 10632,
         "release_date": "2099-01-01",
-        "live_ccu": 1058,
+        "live_ccu": 1054,
         "steam_rating": 79.77,
         "total_reviews": 3099,
         "opencritic_score": "N/A",
@@ -730,7 +730,7 @@
     "Endless Legend 2": {
         "all_time_peak": 4720,
         "release_date": "22 Sep, 2025",
-        "live_ccu": 218,
+        "live_ccu": 220,
         "steam_rating": 82.28,
         "total_reviews": 2562,
         "opencritic_score": 84,
@@ -744,7 +744,7 @@
     "Trails in the Sky: 2nd Chapter": {
         "all_time_peak": 15331,
         "release_date": "2099-01-01",
-        "live_ccu": 795,
+        "live_ccu": 803,
         "steam_rating": 98.26,
         "total_reviews": 1148,
         "opencritic_score": 92,
@@ -758,7 +758,7 @@
     "Flamecraft": {
         "all_time_peak": 300,
         "release_date": "2099-01-01",
-        "live_ccu": 14,
+        "live_ccu": 12,
         "steam_rating": 98.16,
         "total_reviews": 217,
         "opencritic_score": "N/A",
@@ -786,7 +786,7 @@
     "The Guild 1 Remake: Europa 1410": {
         "all_time_peak": 2059,
         "release_date": "2099-01-01",
-        "live_ccu": 48,
+        "live_ccu": 58,
         "steam_rating": 68.84,
         "total_reviews": 414,
         "opencritic_score": "N/A",
@@ -800,7 +800,7 @@
     "Jarred Defense": {
         "all_time_peak": 8,
         "release_date": "2099-01-01",
-        "live_ccu": 0,
+        "live_ccu": 1,
         "steam_rating": 95.0,
         "total_reviews": 20,
         "opencritic_score": "N/A",
@@ -814,7 +814,7 @@
     "Graveyard Keeper II": {
         "all_time_peak": 60443,
         "release_date": "2099-01-01",
-        "live_ccu": 1381,
+        "live_ccu": 1509,
         "steam_rating": 81.51,
         "total_reviews": 5532,
         "opencritic_score": 79,
@@ -828,7 +828,7 @@
     "Rivage": {
         "all_time_peak": 1050,
         "release_date": "2099-01-01",
-        "live_ccu": 34,
+        "live_ccu": 33,
         "steam_rating": 71.43,
         "total_reviews": 441,
         "opencritic_score": "N/A",
@@ -856,9 +856,9 @@
     "Control Resonant": {
         "all_time_peak": 42765,
         "release_date": "2099-01-01",
-        "live_ccu": 1114,
-        "steam_rating": 93.27,
-        "total_reviews": 13058,
+        "live_ccu": 1112,
+        "steam_rating": 93.26,
+        "total_reviews": 13059,
         "opencritic_score": 83,
         "metacritic_score": 83,
         "price_current_eur": 47.99,
@@ -870,7 +870,7 @@
     "Silent Hill: Townfall": {
         "all_time_peak": 8287,
         "release_date": "2099-01-01",
-        "live_ccu": 146,
+        "live_ccu": 139,
         "steam_rating": 72.49,
         "total_reviews": 2919,
         "opencritic_score": 77,
@@ -884,9 +884,9 @@
     "FC 27": {
         "all_time_peak": 95930,
         "release_date": "2099-01-01",
-        "live_ccu": 23354,
+        "live_ccu": 24902,
         "steam_rating": 48.27,
-        "total_reviews": 7087,
+        "total_reviews": 7089,
         "opencritic_score": 77,
         "metacritic_score": 74,
         "price_current_eur": 27.99,
@@ -898,7 +898,7 @@
     "Wild West Pioneers": {
         "all_time_peak": 1756,
         "release_date": "2099-01-01",
-        "live_ccu": 64,
+        "live_ccu": 69,
         "steam_rating": 74.31,
         "total_reviews": 327,
         "opencritic_score": "N/A",
@@ -912,7 +912,7 @@
     "The Witcher 3: Wild Hunt Remastered": {
         "all_time_peak": 137724,
         "release_date": "18 May, 2015",
-        "live_ccu": 12043,
+        "live_ccu": 13776,
         "steam_rating": 96.39,
         "total_reviews": 254799,
         "opencritic_score": "N/A",
@@ -926,9 +926,9 @@
     "Ace Combat 8: Wings of Thebes": {
         "all_time_peak": 52272,
         "release_date": "2099-01-01",
-        "live_ccu": 5054,
-        "steam_rating": 90.24,
-        "total_reviews": 16399,
+        "live_ccu": 5177,
+        "steam_rating": 90.25,
+        "total_reviews": 16402,
         "opencritic_score": 88,
         "metacritic_score": "N/A",
         "price_current_eur": 48.99,
@@ -940,7 +940,7 @@
     "Minecraft Dungeons II": {
         "all_time_peak": 32420,
         "release_date": "2099-01-01",
-        "live_ccu": 399,
+        "live_ccu": 414,
         "steam_rating": 66.48,
         "total_reviews": 6961,
         "opencritic_score": "N/A",
@@ -954,7 +954,7 @@
     "Nivalis Nights": {
         "all_time_peak": 6943,
         "release_date": "2099-01-01",
-        "live_ccu": 343,
+        "live_ccu": 338,
         "steam_rating": 81.82,
         "total_reviews": 3818,
         "opencritic_score": 71,
@@ -968,7 +968,7 @@
     "Transport Fever 3": {
         "all_time_peak": 47135,
         "release_date": "2099-01-01",
-        "live_ccu": 3018,
+        "live_ccu": 3551,
         "steam_rating": 74.84,
         "total_reviews": 4066,
         "opencritic_score": 81,
@@ -982,7 +982,7 @@
     "Way of the Hunter 2": {
         "all_time_peak": 1644,
         "release_date": "26 Mar, 2026",
-        "live_ccu": 156,
+        "live_ccu": 185,
         "steam_rating": 70.49,
         "total_reviews": 1257,
         "opencritic_score": "N/A",
@@ -1010,7 +1010,7 @@
     "Octopath Traveler I & II": {
         "all_time_peak": 17512,
         "release_date": "2099-01-01",
-        "live_ccu": 706,
+        "live_ccu": 683,
         "steam_rating": 93.21,
         "total_reviews": 4888,
         "opencritic_score": 74,
@@ -1024,7 +1024,7 @@
     "Aion 2": {
         "all_time_peak": 397371,
         "release_date": "2099-01-01",
-        "live_ccu": 47815,
+        "live_ccu": 51192,
         "steam_rating": 55.68,
         "total_reviews": 8893,
         "opencritic_score": "N/A",
@@ -1038,7 +1038,7 @@
     "Gears of War: E-Day": {
         "all_time_peak": 31499,
         "release_date": "2099-01-01",
-        "live_ccu": 1089,
+        "live_ccu": 832,
         "steam_rating": 70.0,
         "total_reviews": 9451,
         "opencritic_score": 85,
@@ -1052,7 +1052,7 @@
     "Star Wars: Galactic Racer": {
         "all_time_peak": 17920,
         "release_date": "2099-01-01",
-        "live_ccu": 1186,
+        "live_ccu": 1045,
         "steam_rating": 87.52,
         "total_reviews": 8312,
         "opencritic_score": 87,
@@ -1066,9 +1066,9 @@
     "Clive Barker's Hellraiser: Revival": {
         "all_time_peak": 9439,
         "release_date": "2099-01-01",
-        "live_ccu": 269,
+        "live_ccu": 243,
         "steam_rating": 93.32,
-        "total_reviews": 6527,
+        "total_reviews": 6528,
         "opencritic_score": "N/A",
         "metacritic_score": 69,
         "price_current_eur": 29.99,
@@ -1080,7 +1080,7 @@
     "Kingdom Hearts Collection 1-3": {
         "all_time_peak": 8500,
         "release_date": "13 Jun, 2024",
-        "live_ccu": 1350,
+        "live_ccu": 1131,
         "steam_rating": 86.79,
         "total_reviews": 8684,
         "opencritic_score": "N/A",
@@ -1094,7 +1094,7 @@
     "Neon Abyss 2": {
         "all_time_peak": 2335,
         "release_date": "17 Jul, 2025",
-        "live_ccu": 164,
+        "live_ccu": 146,
         "steam_rating": 88.16,
         "total_reviews": 549,
         "opencritic_score": "N/A",
@@ -1108,7 +1108,7 @@
     "Order of the Sinking Star": {
         "all_time_peak": 8124,
         "release_date": "2099-01-01",
-        "live_ccu": 1076,
+        "live_ccu": 1111,
         "steam_rating": 96.62,
         "total_reviews": 2870,
         "opencritic_score": 85,
@@ -1136,7 +1136,7 @@
     "Permafrost (Early Access)": {
         "all_time_peak": 8114,
         "release_date": "2099-01-01",
-        "live_ccu": 147,
+        "live_ccu": 155,
         "steam_rating": 76.83,
         "total_reviews": 1040,
         "opencritic_score": "N/A",
@@ -1150,7 +1150,7 @@
     "Polda 5.5": {
         "all_time_peak": 203,
         "release_date": "2099-01-01",
-        "live_ccu": 1,
+        "live_ccu": 2,
         "steam_rating": 100.0,
         "total_reviews": 4,
         "opencritic_score": "N/A",
@@ -1164,7 +1164,7 @@
     "Hubert": {
         "all_time_peak": 85,
         "release_date": "2099-01-01",
-        "live_ccu": 2,
+        "live_ccu": 5,
         "steam_rating": 74.63,
         "total_reviews": 67,
         "opencritic_score": "N/A",
@@ -1178,7 +1178,7 @@
     "Planet Zoo 2": {
         "all_time_peak": 44318,
         "release_date": "2099-01-01",
-        "live_ccu": 2298,
+        "live_ccu": 2567,
         "steam_rating": 68.63,
         "total_reviews": 4832,
         "opencritic_score": 82,
@@ -1192,9 +1192,9 @@
     "Valor Mortis": {
         "all_time_peak": 5162,
         "release_date": "2099-01-01",
-        "live_ccu": 239,
-        "steam_rating": 82.78,
-        "total_reviews": 1777,
+        "live_ccu": 266,
+        "steam_rating": 82.8,
+        "total_reviews": 1779,
         "opencritic_score": 79,
         "metacritic_score": 77,
         "price_current_eur": 29.99,
@@ -1206,7 +1206,7 @@
     "Warhammer 40,000: Boltgun 2": {
         "all_time_peak": 1612,
         "release_date": "2099-01-01",
-        "live_ccu": 82,
+        "live_ccu": 84,
         "steam_rating": 95.99,
         "total_reviews": 1123,
         "opencritic_score": 81,
@@ -1220,7 +1220,7 @@
     "Castlevania: Belmont's Curse": {
         "all_time_peak": 21646,
         "release_date": "2099-01-01",
-        "live_ccu": 376,
+        "live_ccu": 328,
         "steam_rating": 87.12,
         "total_reviews": 6445,
         "opencritic_score": 84,
@@ -1234,9 +1234,9 @@
     "Enshrouded (1.0)": {
         "all_time_peak": 160405,
         "release_date": "24 Jan, 2024",
-        "live_ccu": 10578,
+        "live_ccu": 10933,
         "steam_rating": 87.72,
-        "total_reviews": 57258,
+        "total_reviews": 57259,
         "opencritic_score": 83,
         "metacritic_score": 87,
         "price_current_eur": 31.99,
@@ -1248,7 +1248,7 @@
     "Frosthaven": {
         "all_time_peak": 1708,
         "release_date": "31 Jul, 2025",
-        "live_ccu": 167,
+        "live_ccu": 173,
         "steam_rating": 73.23,
         "total_reviews": 721,
         "opencritic_score": "N/A",
@@ -1262,7 +1262,7 @@
     "Beyond These Stars (Game Pass)": {
         "all_time_peak": 811,
         "release_date": "2099-01-01",
-        "live_ccu": 10,
+        "live_ccu": 17,
         "steam_rating": 72.12,
         "total_reviews": 208,
         "opencritic_score": "N/A",
@@ -1290,7 +1290,7 @@
     "Athanasia (Early Access)": {
         "all_time_peak": 33,
         "release_date": "2099-01-01",
-        "live_ccu": 1,
+        "live_ccu": 0,
         "steam_rating": 90.48,
         "total_reviews": 63,
         "opencritic_score": "N/A",
@@ -1304,7 +1304,7 @@
     "Star Trek: Outposts Unknown": {
         "all_time_peak": 670,
         "release_date": "2099-01-01",
-        "live_ccu": 20,
+        "live_ccu": 18,
         "steam_rating": 51.35,
         "total_reviews": 185,
         "opencritic_score": "N/A",
@@ -1318,9 +1318,9 @@
     "Final Fantasy Resonance": {
         "all_time_peak": 42799,
         "release_date": "2099-01-01",
-        "live_ccu": 2196,
+        "live_ccu": 2075,
         "steam_rating": 96.83,
-        "total_reviews": 5490,
+        "total_reviews": 5491,
         "opencritic_score": 85,
         "metacritic_score": 85,
         "price_current_eur": 44.99,
@@ -1333,7 +1333,7 @@
         "all_time_peak": 2,
         "release_date": "2099-01-01",
         "live_ccu": 0,
-        "steam_rating": 65.47,
+        "steam_rating": 65.48,
         "total_reviews": 7188,
         "opencritic_score": 83,
         "metacritic_score": 84,
@@ -1360,9 +1360,9 @@
     "Phantom Blade Zero": {
         "all_time_peak": 833479,
         "release_date": "2099-01-01",
-        "live_ccu": 19403,
+        "live_ccu": 20129,
         "steam_rating": 95.22,
-        "total_reviews": 17150,
+        "total_reviews": 17151,
         "opencritic_score": 88,
         "metacritic_score": 88,
         "price_current_eur": 59.99,
@@ -1388,9 +1388,9 @@
     "Gravhounds (EA)": {
         "all_time_peak": 1216,
         "release_date": "2099-01-01",
-        "live_ccu": 51,
-        "steam_rating": 89.96,
-        "total_reviews": 498,
+        "live_ccu": 40,
+        "steam_rating": 89.78,
+        "total_reviews": 499,
         "opencritic_score": "N/A",
         "metacritic_score": "N/A",
         "price_current_eur": 14.99,
@@ -1402,9 +1402,9 @@
     "ArcheAge Chronicles (EA)": {
         "all_time_peak": 25945,
         "release_date": "2099-01-01",
-        "live_ccu": 1268,
-        "steam_rating": 71.34,
-        "total_reviews": 3095,
+        "live_ccu": 1309,
+        "steam_rating": 71.35,
+        "total_reviews": 3096,
         "opencritic_score": "N/A",
         "metacritic_score": "N/A",
         "price_current_eur": 23.99,
@@ -1416,7 +1416,7 @@
     "Lightyear Frontier (1.0)": {
         "all_time_peak": 5878,
         "release_date": "4 Nov, 2026",
-        "live_ccu": 483,
+        "live_ccu": 496,
         "steam_rating": 83.3,
         "total_reviews": 3294,
         "opencritic_score": 77,
@@ -1444,9 +1444,9 @@
     "Void/Breaker (1.0)": {
         "all_time_peak": 855,
         "release_date": "19 Aug, 2025",
-        "live_ccu": 81,
+        "live_ccu": 68,
         "steam_rating": 92.81,
-        "total_reviews": 2699,
+        "total_reviews": 2700,
         "opencritic_score": "N/A",
         "metacritic_score": "N/A",
         "price_current_eur": 16.19,
@@ -1458,7 +1458,7 @@
     "County of Fortune (EA)": {
         "all_time_peak": 975,
         "release_date": "2099-01-01",
-        "live_ccu": 79,
+        "live_ccu": 76,
         "steam_rating": 81.88,
         "total_reviews": 160,
         "opencritic_score": "N/A",
@@ -1472,7 +1472,7 @@
     "Underkeep": {
         "all_time_peak": 2874,
         "release_date": "2099-01-01",
-        "live_ccu": 159,
+        "live_ccu": 201,
         "steam_rating": 89.67,
         "total_reviews": 1210,
         "opencritic_score": "N/A",
@@ -1500,7 +1500,7 @@
     "Dreadmoor": {
         "all_time_peak": 5104,
         "release_date": "2099-01-01",
-        "live_ccu": 279,
+        "live_ccu": 281,
         "steam_rating": 81.67,
         "total_reviews": 1244,
         "opencritic_score": "N/A",
@@ -1514,9 +1514,9 @@
     "Football Manager 27": {
         "all_time_peak": 79394,
         "release_date": "2099-01-01",
-        "live_ccu": 29021,
-        "steam_rating": 83.12,
-        "total_reviews": 1908,
+        "live_ccu": 34667,
+        "steam_rating": 83.13,
+        "total_reviews": 1909,
         "opencritic_score": 82,
         "metacritic_score": 80,
         "price_current_eur": 47.99,
@@ -1528,9 +1528,9 @@
     "Warhammer Survivors": {
         "all_time_peak": 16435,
         "release_date": "2099-01-01",
-        "live_ccu": 1066,
+        "live_ccu": 1064,
         "steam_rating": 81.9,
-        "total_reviews": 4199,
+        "total_reviews": 4200,
         "opencritic_score": 75,
         "metacritic_score": 79,
         "price_current_eur": 5.99,
@@ -1542,7 +1542,7 @@
     "Trees Hate You": {
         "all_time_peak": 695,
         "release_date": "2099-01-01",
-        "live_ccu": 52,
+        "live_ccu": 55,
         "steam_rating": 91.99,
         "total_reviews": 562,
         "opencritic_score": "N/A",
@@ -1556,7 +1556,7 @@
     "Spirit Crossing": {
         "all_time_peak": 939,
         "release_date": "2099-01-01",
-        "live_ccu": 146,
+        "live_ccu": 127,
         "steam_rating": 86.68,
         "total_reviews": 443,
         "opencritic_score": "N/A",
@@ -1570,7 +1570,7 @@
     "Dawn of Defense": {
         "all_time_peak": 1026,
         "release_date": "2099-01-01",
-        "live_ccu": 107,
+        "live_ccu": 129,
         "steam_rating": 69.87,
         "total_reviews": 156,
         "opencritic_score": "N/A",
@@ -1626,7 +1626,7 @@
     "Appulse": {
         "all_time_peak": 95,
         "release_date": "2099-01-01",
-        "live_ccu": 4,
+        "live_ccu": 2,
         "steam_rating": 90.62,
         "total_reviews": 96,
         "opencritic_score": "N/A",
@@ -1640,7 +1640,7 @@
     "Grimkeep": {
         "all_time_peak": 1090,
         "release_date": "2099-01-01",
-        "live_ccu": 54,
+        "live_ccu": 66,
         "steam_rating": 84.08,
         "total_reviews": 314,
         "opencritic_score": "N/A",
@@ -1654,7 +1654,7 @@
     "Hela: of Mice & Magic": {
         "all_time_peak": 2636,
         "release_date": "2099-01-01",
-        "live_ccu": 125,
+        "live_ccu": 145,
         "steam_rating": 79.67,
         "total_reviews": 369,
         "opencritic_score": "N/A",
@@ -1682,7 +1682,7 @@
     "Thief: The Dark Project Remastered": {
         "all_time_peak": 1600,
         "release_date": "2099-01-01",
-        "live_ccu": 114,
+        "live_ccu": 123,
         "steam_rating": 93.21,
         "total_reviews": 574,
         "opencritic_score": "N/A",
@@ -1696,7 +1696,7 @@
     "Dragon Quest Monsters: The Withered World": {
         "all_time_peak": 32675,
         "release_date": "2099-01-01",
-        "live_ccu": 1999,
+        "live_ccu": 2053,
         "steam_rating": 68.36,
         "total_reviews": 177,
         "opencritic_score": "N/A",
@@ -1710,8 +1710,8 @@
     "Warhammer 40,000: Dawn of War IV": {
         "all_time_peak": 71023,
         "release_date": "2099-01-01",
-        "live_ccu": 6930,
-        "steam_rating": 78.14,
+        "live_ccu": 7225,
+        "steam_rating": 78.15,
         "total_reviews": 9751,
         "opencritic_score": "N/A",
         "metacritic_score": 84,
@@ -1724,7 +1724,7 @@
     "Rayman Legends Retold": {
         "all_time_peak": 7114,
         "release_date": "2099-01-01",
-        "live_ccu": 188,
+        "live_ccu": 247,
         "steam_rating": 85.6,
         "total_reviews": 993,
         "opencritic_score": "N/A",
@@ -1738,9 +1738,9 @@
     "Guns of Eschaton": {
         "all_time_peak": 1176,
         "release_date": "2099-01-01",
-        "live_ccu": 219,
-        "steam_rating": 78.42,
-        "total_reviews": 380,
+        "live_ccu": 194,
+        "steam_rating": 78.27,
+        "total_reviews": 382,
         "opencritic_score": "N/A",
         "metacritic_score": 73,
         "price_current_eur": 49.99,
@@ -1752,7 +1752,7 @@
     "Professor Layton and the New World of Steam": {
         "all_time_peak": 3271,
         "release_date": "9 Dec, 2026",
-        "live_ccu": 434,
+        "live_ccu": 493,
         "steam_rating": 68.45,
         "total_reviews": 168,
         "opencritic_score": "N/A",
@@ -1766,7 +1766,7 @@
     "Attack on Titan 3": {
         "all_time_peak": 8741,
         "release_date": "2099-01-01",
-        "live_ccu": 2698,
+        "live_ccu": 2631,
         "steam_rating": 64.97,
         "total_reviews": 922,
         "opencritic_score": "N/A",
@@ -1780,9 +1780,9 @@
     "Stage Tour": {
         "all_time_peak": 4368,
         "release_date": "2099-01-01",
-        "live_ccu": 286,
-        "steam_rating": 48.59,
-        "total_reviews": 1920,
+        "live_ccu": 246,
+        "steam_rating": 48.62,
+        "total_reviews": 1921,
         "opencritic_score": "N/A",
         "metacritic_score": 73,
         "price_current_eur": 39.99,
@@ -1794,7 +1794,7 @@
     "Citystate Metropolis": {
         "all_time_peak": 2432,
         "release_date": "2099-01-01",
-        "live_ccu": 833,
+        "live_ccu": 861,
         "steam_rating": 91.02,
         "total_reviews": 846,
         "opencritic_score": "N/A",
@@ -1808,9 +1808,9 @@
     "Path of Exile 2 (1.0)": {
         "all_time_peak": 680558,
         "release_date": "6 Dec, 2024",
-        "live_ccu": 250033,
+        "live_ccu": 264073,
         "steam_rating": 79.3,
-        "total_reviews": 105184,
+        "total_reviews": 105189,
         "opencritic_score": "N/A",
         "metacritic_score": "N/A",
         "price_current_eur": 0.0,
@@ -1850,7 +1850,7 @@
     "Mourning Tide": {
         "all_time_peak": 48,
         "release_date": "2099-01-01",
-        "live_ccu": 1,
+        "live_ccu": 0,
         "steam_rating": 81.18,
         "total_reviews": 85,
         "opencritic_score": "N/A",
@@ -1878,7 +1878,7 @@
     "Yooka-Laylee and the Impossible Lair: Definitive Edition": {
         "all_time_peak": 24,
         "release_date": "2099-01-01",
-        "live_ccu": 6,
+        "live_ccu": 5,
         "steam_rating": 80.81,
         "total_reviews": 620,
         "opencritic_score": "N/A",
@@ -1892,9 +1892,9 @@
     "Defilade (Early Access)": {
         "all_time_peak": 15168,
         "release_date": "2099-01-01",
-        "live_ccu": 7624,
+        "live_ccu": 7645,
         "steam_rating": 81.04,
-        "total_reviews": 4541,
+        "total_reviews": 4551,
         "opencritic_score": "N/A",
         "metacritic_score": "N/A",
         "price_current_eur": 18.53,
@@ -1906,7 +1906,7 @@
     "Sanitarium Enhanced": {
         "all_time_peak": 41,
         "release_date": "2099-01-01",
-        "live_ccu": 11,
+        "live_ccu": 12,
         "steam_rating": 85.71,
         "total_reviews": 28,
         "opencritic_score": "N/A",
@@ -1920,7 +1920,7 @@
     "Lumi: A Cat in the Mist": {
         "all_time_peak": 24,
         "release_date": "2099-01-01",
-        "live_ccu": 1,
+        "live_ccu": 2,
         "steam_rating": 30.0,
         "total_reviews": 10,
         "opencritic_score": "N/A",
@@ -1948,7 +1948,7 @@
     "Nightfall Surge": {
         "all_time_peak": 2,
         "release_date": "2099-01-01",
-        "live_ccu": 0,
+        "live_ccu": 1,
         "steam_rating": 100.0,
         "total_reviews": 3,
         "opencritic_score": "N/A",
@@ -1962,7 +1962,7 @@
     "Hero of the Kingdom: Echoes": {
         "all_time_peak": 234,
         "release_date": "2099-01-01",
-        "live_ccu": 28,
+        "live_ccu": 33,
         "steam_rating": 66.67,
         "total_reviews": 51,
         "opencritic_score": "N/A",
