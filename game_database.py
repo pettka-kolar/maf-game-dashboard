@@ -883,7 +883,7 @@ GAME_DATABASE = {
         "opencritic_id": 0,
         "opencritic_slug": "emberville",
         "backup_peak": 0,
-        "release_date": "2026-10-27",
+        "release_date": "2027-01-07",
         "origin": None
     },
     "Phantom Blade Zero": {
@@ -1291,5 +1291,59 @@ GAME_DATABASE = {
         "backup_peak": 0,
         "release_date": "2026-12-22",
         "origin": "SK"
+    },
+    "Armatus (Game Pass)": {
+        "steam_id": 3660710,
+        "metacritic_slug": "pc/armatus",
+        "opencritic_id": 0,
+        "opencritic_slug": "armatus",
+        "backup_peak": 0,
+        "release_date": "2027-01-07",
+        "origin": None
+    },
+    "Danganronpa 2×2": {
+        "steam_id": 3751230,
+        "metacritic_slug": "pc/danganronpa-2x2",
+        "opencritic_id": 0,
+        "opencritic_slug": "danganronpa-2x2",
+        "backup_peak": 0,
+        "release_date": "2027-01-13",
+        "origin": None
+    },
+    "13Z: The Zodiac Trials": {
+        "steam_id": 2348250,
+        "metacritic_slug": "pc/13z-the-zodiac-trials",
+        "opencritic_id": 0,
+        "opencritic_slug": "13z-the-zodiac-trials",
+        "backup_peak": 0,
+        "release_date": "2027-01-14",
+        "origin": None
+    },
+    "Stranger Than Heaven (Game Pass)": {
+        "steam_id": 4260840,
+        "metacritic_slug": "pc/stranger-than-heaven",
+        "opencritic_id": 0,
+        "opencritic_slug": "stranger-than-heaven",
+        "backup_peak": 0,
+        "release_date": "2027-01-14",
+        "origin": None
+    },
+    "Ananta": {
+        "steam_id": 4814120,
+        "metacritic_slug": "pc/ananta",
+        "opencritic_id": 0,
+        "opencritic_slug": "ananta",
+        "backup_peak": 0,
+        "release_date": "2027-01-14",
+        "origin": None
+    },
+    "TankRat": {
+        "steam_id": 1637460,
+        "metacritic_slug": "pc/tankrat",
+        "opencritic_id": 0,
+        "opencritic_slug": "tankrat",
+        "backup_peak": 0,
+        "release_date": "2027-01-15",
+        "origin": None
     }
 }
